@@ -1,0 +1,5 @@
+# Public-domain/CC videos for simulation/testing (NOT training). If a URL 404s, replace it.
+# We'll use Internet Archive CC videos because their direct links are stable.
+https://archive.org/download/CC_1914_02_21_The_Grand_Canyon/CC_1914_02_21_The_Grand_Canyon_512kb.mp4
+https://archive.org/download/ElephantsDream/ed_1024_512kb.mp4
+https://archive.org/download/big_buck_bunny_720p/big_buck_bunny_720p_1mb.mp4
